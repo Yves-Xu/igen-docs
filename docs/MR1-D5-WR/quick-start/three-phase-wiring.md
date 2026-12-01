@@ -14,7 +14,7 @@ The power must be completely disconnected and verified de-energized before wirin
 ## Standard Three-Phase Wiring
 
 1. Use wire strippers to strip 6–8 mm of insulation from the wire end, then crimp with a terminal matching the wire gauge.
-2. Connect the neutral wire (N) and the three-phase live wires (L1, L2, L3) to the meter terminals according to the terminal markings.
+2. Disconnect the circuit power supply and take proper electrical protection measures before installing the meter.Connect the neutral wire (N) and the three-phase live wires (L1, L2, L3) to the meter terminals according to the terminal markings.
 
    ![Standard three-phase power terminal wiring](img/mr3-ac-terminals.png)
 
