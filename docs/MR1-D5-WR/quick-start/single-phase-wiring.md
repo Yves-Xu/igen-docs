@@ -17,7 +17,7 @@ The power must be completely disconnected and verified de-energized before wirin
 
    ![Stripping and terminal crimping](img/ac-wiring-strip.png)
 
-2. Connect the neutral wire (N) and the live wire (L) to the meter terminals according to the terminal markings.
+2. Disconnect the circuit power supply and take proper electrical protection measures before installing the meter.Connect the neutral wire (N) and the live wire (L) to the meter terminals according to the terminal markings.
 
    ![Single-phase power terminal wiring](img/mr1-ac-terminals.png)
 
