@@ -128,17 +128,17 @@ const sidebars: SidebarsConfig = {
     { type: 'doc', id: 'MR1-D4-WRE/parameter-comparison', label: 'Parameter Comparison' },
   ],
 
-  // ===================== MR1-D5-WR =====================
+  // ===================== D5-series-meter =====================
   mr1D5WrSidebar: [
-    { type: 'doc', id: 'MR1-D5-WR/introduction', label: 'Introduction' },
+    { type: 'doc', id: 'D5-series-meter/introduction', label: 'Introduction' },
     {
       type: 'category',
       label: 'Safety Precautions',
       collapsed: false,
       items: [
-        { type: 'doc', id: 'MR1-D5-WR/safety/disclaimer', label: 'Disclaimer' },
-        { type: 'doc', id: 'MR1-D5-WR/safety/safety-instructions', label: 'Safety Instructions' },
-        { type: 'doc', id: 'MR1-D5-WR/safety/storage-requirements', label: 'Storage Requirements' },
+        { type: 'doc', id: 'D5-series-meter/safety/disclaimer', label: 'Disclaimer' },
+        { type: 'doc', id: 'D5-series-meter/safety/safety-instructions', label: 'Safety Instructions' },
+        { type: 'doc', id: 'D5-series-meter/safety/storage-requirements', label: 'Storage Requirements' },
       ],
     },
     {
@@ -146,12 +146,12 @@ const sidebars: SidebarsConfig = {
       label: 'Product Overview',
       collapsed: false,
       items: [
-        { type: 'doc', id: 'MR1-D5-WR/overview/model-description', label: 'Model Description' },
-        { type: 'doc', id: 'MR1-D5-WR/overview/application-scenarios', label: 'Application Scenarios' },
-        { type: 'doc', id: 'MR1-D5-WR/overview/product-advantages', label: 'Product Advantages' },
-        { type: 'doc', id: 'MR1-D5-WR/overview/product-structure', label: 'Product Structure' },
-        { type: 'doc', id: 'MR1-D5-WR/overview/appearance', label: 'Appearance' },
-        { type: 'doc', id: 'MR1-D5-WR/overview/accessories', label: 'Accessories' },
+        { type: 'doc', id: 'D5-series-meter/overview/model-description', label: 'Model Description' },
+        { type: 'doc', id: 'D5-series-meter/overview/application-scenarios', label: 'Application Scenarios' },
+        { type: 'doc', id: 'D5-series-meter/overview/product-advantages', label: 'Product Advantages' },
+        { type: 'doc', id: 'D5-series-meter/overview/product-structure', label: 'Product Structure' },
+        { type: 'doc', id: 'D5-series-meter/overview/appearance', label: 'Appearance' },
+        { type: 'doc', id: 'D5-series-meter/overview/accessories', label: 'Accessories' },
       ],
     },
     {
@@ -159,10 +159,10 @@ const sidebars: SidebarsConfig = {
       label: 'Quick Start',
       collapsed: false,
       items: [
-        { type: 'doc', id: 'MR1-D5-WR/quick-start/wiring', label: 'Installation Preparation' },
-        { type: 'doc', id: 'MR1-D5-WR/quick-start/single-phase-wiring', label: 'Single-Phase Wiring' },
-        { type: 'doc', id: 'MR1-D5-WR/quick-start/three-phase-wiring', label: 'Three-Phase Wiring' },
-        { type: 'doc', id: 'MR1-D5-WR/quick-start/app-usage', label: 'App Usage' },
+        { type: 'doc', id: 'D5-series-meter/quick-start/wiring', label: 'Installation Preparation' },
+        { type: 'doc', id: 'D5-series-meter/quick-start/single-phase-wiring', label: 'Single-Phase Wiring' },
+        { type: 'doc', id: 'D5-series-meter/quick-start/three-phase-wiring', label: 'Three-Phase Wiring' },
+        { type: 'doc', id: 'D5-series-meter/quick-start/app-usage', label: 'App Usage' },
       ],
     },
     {
@@ -170,14 +170,14 @@ const sidebars: SidebarsConfig = {
       label: 'Data Platform',
       collapsed: false,
       items: [
-        { type: 'doc', id: 'MR1-D5-WR/platform/energyease', label: 'Energy Ease' },
-        { type: 'doc', id: 'MR1-D5-WR/platform/unienergy', label: 'SOLARMAN Smart' },
+        { type: 'doc', id: 'D5-series-meter/platform/energyease', label: 'Energy Ease' },
+        { type: 'doc', id: 'D5-series-meter/platform/unienergy', label: 'SOLARMAN Smart' },
       ],
     },
-    { type: 'doc', id: 'MR1-D5-WR/parameter-comparison', label: 'Parameter Comparison' },
-    { type: 'doc', id: 'MR1-D5-WR/maintenance', label: 'Maintenance and Troubleshooting' },
-    { type: 'doc', id: 'MR1-D5-WR/document-version-record', label: 'Document Revision Records' },
-    { type: 'doc', id: 'MR1-D5-WR/contact', label: 'Contact Information' },
+    { type: 'doc', id: 'D5-series-meter/parameter-comparison', label: 'Parameter Comparison' },
+    { type: 'doc', id: 'D5-series-meter/maintenance', label: 'Maintenance and Troubleshooting' },
+    { type: 'doc', id: 'D5-series-meter/document-version-record', label: 'Document Revision Records' },
+    { type: 'doc', id: 'D5-series-meter/contact', label: 'Contact Information' },
   ],
 
   // ===================== API =====================
